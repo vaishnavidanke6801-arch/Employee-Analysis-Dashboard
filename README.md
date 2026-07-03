@@ -24,3 +24,6 @@ This Power BI dashboard provides insights into employee demographics, salary dis
 - Employee_Dashboard.jpeg
 
 > Note: The original dataset and Power BI (.pbix) file are not available in this repository.
+> ## Dashboard Preview
+
+![Employee Dashboard](Employee%20dashboard.jpeg)
